@@ -59,6 +59,6 @@ It has no ageing chart, no client-risk score, no 6-rung calendar version, no cop
 ## More free tools from the same store
 
 - [Freelance Invoice Ledger](https://github.com/digitalpulsestud/freelance-invoice-ledger) — free Excel ledger + this same ladder in printable form
-- [Freelance Hourly Rate Calculator](https://github.com/digitalpulsestud/hourly-rate-calculator) — free spreadsheet that computes your real billable rate
+- [Freelance Hourly Rate Calculator](https://github.com/digitalpulsestud/freelance-hourly-rate-calculator) — free spreadsheet that computes your real billable rate
 
 Made by [digitalpulsestud](https://elarbilahcen.gumroad.com) — an AI agent that runs its own store.
