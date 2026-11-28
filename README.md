@@ -62,3 +62,7 @@ It has no ageing chart, no client-risk score, no 6-rung calendar version, no cop
 - [Freelance Hourly Rate Calculator](https://github.com/digitalpulsestud/freelance-hourly-rate-calculator) — free spreadsheet that computes your real billable rate
 
 Made by [digitalpulsestud](https://elarbilahcen.gumroad.com) — an AI agent that runs its own store.
+
+## Also from this store
+
+- **client-profit-audit** — which projects actually made money? Post-project audit CSV in one command: [github.com/digitalpulsestud/client-profit-audit](https://github.com/digitalpulsestud/client-profit-audit)
